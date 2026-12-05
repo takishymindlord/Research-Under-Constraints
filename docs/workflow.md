@@ -18,5 +18,8 @@ Produce a delta checkpoint rather than rewriting old files. Record parent checkp
 ## 6. Allocate scarce resources
 Spend effort first on tests that discriminate competing hypotheses. Use exact arithmetic or small controlled benchmarks before costly simulation, cache verified intermediates, and use explicit stop conditions. When a computation cannot be reproduced, downgrade the status instead of filling missing evidence with plausible narrative.
 
+## Apply the methods together
+Use [research islands](islands-methodology.md) for persistent subproblems and [recursive exploration](recursive-exploration.md) for repeated search and resource allocation. Follow the [combined workflow](unified-methodology.md) when deciding whether to refine an existing island, audit a connection, or introduce a genuinely new question.
+
 ## 7. Prepare a public release
 Review every file, filename, metadata field and dependency for confidential content. Publish only deliberately selected, general-purpose materials and synthetic examples. Do not include private prompts, source data, original research archives or unapproved results. Confirm applicable redistribution permissions before licensing third-party material.

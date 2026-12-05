@@ -1,0 +1,12 @@
+# Exploration round
+- Round ID and existing island:
+- Bottleneck and frozen scope:
+- Candidate approaches, including baseline and rival:
+- Predeclared evidence gate for each:
+- Estimated time / computation / other cost:
+- Selected tests and reason:
+- Actual resource use and outcomes:
+- Retained results and reusable checks:
+- Rejected alternatives and limitations:
+- Proposed connection or new question, if necessary:
+- Reason to repeat, reallocate, or stop:

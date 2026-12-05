@@ -1,0 +1,13 @@
+# Island record
+- Stable ID:
+- Parent question:
+- Narrow question and scope:
+- Why existing islands cannot cover it (if new):
+- Frozen assumptions and source versions:
+- Inputs and expected output:
+- Dependencies and compatible interfaces:
+- Success / failure / inconclusive criteria:
+- Current status and latest checkpoint:
+- Evidence and reproducibility instructions:
+- Counterexamples and failed attempts:
+- Resource budget and next decisive test:

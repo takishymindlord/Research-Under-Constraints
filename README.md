@@ -14,6 +14,16 @@ This repository shares the **method**, not the unpublished research that motivat
 
 See [the workflow](docs/workflow.md), [templates](templates/) and the [worked example](examples/README.md).
 
+## Two complementary methods
+
+- [Research islands](docs/islands-methodology.md): organize difficult questions into tractable, persistent subproblems. Audit connections between them rather than increasing the number of islands by default.
+- [Recursive exploration](docs/recursive-exploration.md): explore alternatives, select by evidence and resource cost, consolidate, identify a missing investigative direction, and repeat.
+- [Combined workflow](docs/unified-methodology.md): use islands as the research architecture and recursive exploration as the process for deciding what to investigate next.
+
+These are general-purpose research practices, not scientific theories or claims about nature. They are intended to help researchers spend limited resources on useful, verifiable progress.
+
+Use the [island template](templates/island.md), [connection audit](templates/percolation-audit.md), and [exploration record](templates/exploration-round.md) to get started.
+
 ## Try the example
 
 Requires Python 3.10+; no external dependencies.
@@ -25,13 +35,23 @@ python -m unittest discover -s tests -v
 
 The deliberately elementary example demonstrates why agreement on finitely many observations does not establish a universal law. It is invented for this repository and does not contain any private research result.
 
+## Map research connections
+
+Run the independent synthetic example:
+
+```sh
+python tools/island_graph.py examples/recursive_research/islands.json
+```
+
+The tool reports groups of islands linked by recorded accepted audits. It does not prove a connection, endorse an audit, or establish a scientific conclusion. See [the worked research-planning example](examples/recursive_research/README.md).
+
 ## Resource-aware design
 
 Use small exact benchmarks before scaling numerical work. Preserve compact, machine-readable evidence and correction deltas instead of regenerating entire archives. Prioritize checks that can eliminate hypotheses over expansive speculative searches. Use multiple models where available, but do not equate model agreement with independent proof.
 
 ## Status and scope
 
-Initial public methodology release. No claims are made about external adoption, formal certification, or the success of the underlying unpublished scientific projects. The example and templates are general-purpose. No private source material, results, logs, archives, or data are included.
+Public methodology release with research islands and recursive exploration. No claims are made about external adoption, formal certification, or the success of the underlying unpublished scientific projects. The example and templates are general-purpose. No private source material, results, logs, archives, or data are included.
 
 ## Contributing
 

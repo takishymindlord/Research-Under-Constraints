@@ -1,0 +1,8 @@
+{
+  "islands": ["venue", "schedule", "registration", "refreshments"],
+  "connections": [
+    {"a": "schedule", "b": "registration", "status": "accepted", "audit": "synthetic-check-01"},
+    {"a": "venue", "b": "schedule", "status": "proposed", "audit": ""},
+    {"a": "registration", "b": "refreshments", "status": "rejected", "audit": "synthetic-check-02"}
+  ]
+}
