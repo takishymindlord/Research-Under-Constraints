@@ -1,0 +1,17 @@
+# Correction cycle
+- Checkpoint ID:
+- Parent checkpoint / hash:
+- Date and responsible reviewer:
+- Research question and scope:
+- Frozen sources and assumptions:
+- Proposed claim:
+- Competing explanation(s):
+- Predeclared pass / fail / inconclusive gate:
+- Method and execution command:
+- Evidence paths and environment:
+- Outcome and claim status:
+- Counterexamples / failed attempts:
+- Changes from parent (and reasons):
+- Limitations and outstanding obligations:
+- Manifest path:
+- Next narrow test:

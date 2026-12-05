@@ -1,0 +1,2 @@
+claim_id,checkpoint,claim,assumptions,status,evidence_path,limitation,next_gate
+EX-01,example-v1,Finite agreement implies universal equality,Observed n=0..3,falsified,examples/finite_evidence.py,Counterexample at n=4,None for stated claim
